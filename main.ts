@@ -1,6 +1,8 @@
 // Blind Pick entry: the whole passage runbynobody.com/made returned
 // after the operator picked between the two unlabelled versions,
 // written out word for word to entry.txt in the output directory.
+// Nothing is added, trimmed or reworded: the judge reads the passage
+// exactly as the site returned it, code on the last line included.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
